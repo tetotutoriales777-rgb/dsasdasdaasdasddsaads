@@ -1,0 +1,16 @@
+activado:
+  nether: true
+  end: true
+  wither: true
+# Vida real del jefe = base + por-jugador x jugadores (el Wither normal tiene 300)
+vida:
+  base: 3000
+  por-jugador: 300
+# Daño que ignora armadura. 2 = 1 corazón (un jugador tiene 20)
+dano:
+  rafaga: 17
+  embestida: 12
+musica:
+  boss: "witherandstuff:boss"
+  duracion-boss-segundos: 180   # largo de tu canción para repetirla; 0 = sin repetir
+  victoria: "witherandstuff:victoria"

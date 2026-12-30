@@ -1,0 +1,31 @@
+WITHER AND STUFF (Paper 26.4, Java 25)
+
+COMPILAR (sin instalar nada)
+1. Crea un repositorio nuevo en github.com.
+2. Sube TODO el contenido de esta carpeta, incluida la carpeta oculta .github
+3. Pestaña Actions > build > espera el check verde > descarga "WitherAndStuff".
+4. Pon el .jar en la carpeta plugins y reinicia el servidor.
+(Con Java 25 y Maven en tu PC: mvn package)
+
+COMANDOS (solo OP)
+/nether activar | desactivar
+/end activar | desactivar
+/wither activar | desactivar
+
+MÚSICA
+En resourcepack/assets/witherandstuff/sounds/ pon:
+  boss.ogg      (los primeros 15 s son la aparición)
+  victoria.ogg  (suena una sola vez)
+Copia la carpeta "assets" dentro de tu resource pack (el que tiene pack.mcmeta).
+En config.yml ajusta duracion-boss-segundos al largo de boss.ogg.
+
+PELEA
+- Solo un Wither jefe a la vez. Se invoca como siempre.
+- 15 s de aparición, luego 3 wither skeletons por jugador.
+- Alterna cacería (desaparece y embiste por la espalda a cada jugador) y ráfaga (círculo rojo, 4.5 s).
+- 50%: aparecen 5 cabezas que disparan.
+- 25%: doble defensa, más skeletons y ataques seguidos.
+- Cada vez que invoca skeletons se protege: es inmune y no ataca hasta que mueran todos.
+- Al morir: animación y una Nether Star para cada jugador que le hizo daño.
+
+Vida y daño se cambian en plugins/WitherAndStuff/config.yml

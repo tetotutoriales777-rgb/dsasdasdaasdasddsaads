@@ -1,0 +1,10 @@
+name: WitherAndStuff
+version: '1.0'
+main: witherandstuff.Main
+api-version: '26.4'
+commands:
+  nether: { usage: /nether activar|desactivar, permission: witherandstuff.admin }
+  end: { usage: /end activar|desactivar, permission: witherandstuff.admin }
+  wither: { usage: /wither activar|desactivar, permission: witherandstuff.admin }
+permissions:
+  witherandstuff.admin: { default: op }

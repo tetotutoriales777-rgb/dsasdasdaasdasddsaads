@@ -1,0 +1,4 @@
+{
+  "boss": { "sounds": [ { "name": "witherandstuff:boss", "stream": true } ] },
+  "victoria": { "sounds": [ { "name": "witherandstuff:victoria", "stream": true } ] }
+}
